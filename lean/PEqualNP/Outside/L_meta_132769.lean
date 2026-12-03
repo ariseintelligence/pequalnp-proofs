@@ -55,6 +55,7 @@ theorem PEqualNP.Outside.L_meta_132769 :
     have value := same x y xy equal D.output ((evalD x).trans hi)
     rw [evalD y, lo] at value
     cases value
+  -- Each drop in the output forces a strict increase in inversion rank.
   have first := falls (row 8) (row 24) ab (by decide) (by decide)
   have middle := mono bc
   have last := falls (row 25) (row 27) cd (by decide) (by decide)
